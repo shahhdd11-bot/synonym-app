@@ -22,6 +22,8 @@ def home():
     <form>
         <input name="word">
         <button>Search</button>
+
+        <h1>Synonym Finder</h1>
     </form>
     <p>{result}</p>
     """
