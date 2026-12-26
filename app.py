@@ -5,6 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
+
     word = request.args.get("word", "")
     result = ""
     if word:
